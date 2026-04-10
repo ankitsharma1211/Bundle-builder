@@ -1,6 +1,7 @@
-import ProductCard from "./productCard";
+import ProductCard from "./ProductCard";
 
 export default function ProductGrid({ products, onAdd, loading }) {
+  // Show loading skeletons if products are still loading
   if (loading) {
     return (
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

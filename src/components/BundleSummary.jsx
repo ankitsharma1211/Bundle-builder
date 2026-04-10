@@ -1,5 +1,7 @@
 export default function BundleSummary({ bundle, onRemove, onClear }) {
+  // Max items for bundle is 6, show progress bar
   const maxItems = 6;
+  // Calculate progress percentage
   const progress = (bundle.length / maxItems) * 100;
   return (
     <div className="fixed bottom-0 left-0 right-0 bg-white p-4 shadow-lg">

@@ -1,4 +1,5 @@
 export default function ProductCard({ product, onAdd }) {
+  // Get first image of product
   const image = product.images.edges[0]?.node.src;
   return (
     <div className="bg-white p-4 rounded shadow">
